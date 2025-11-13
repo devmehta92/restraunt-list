@@ -1,0 +1,343 @@
+.outerContainer {
+  min-height: 100vh;
+  padding: 40px 24px 64px;
+  /* background: radial-gradient(circle at top, #1d4ed8, #0f172a 55%); */
+}
+
+.contentContainer {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.headerContainer {
+  text-align: center;
+  color: #e2e8f0;
+  margin-bottom: 32px;
+}
+
+.headerLabel {
+  text-transform: uppercase;
+  font-size: 12px;
+  color: #94a3b8;
+  margin-bottom: 8px;
+}
+
+.headerContainer h1 {
+  margin: 0 0 8px;
+  font-size: clamp(32px, 4vw, 44px);
+}
+
+.headerDescription {
+  max-width: 640px;
+  margin: 8px auto 0;
+  color: #cbd5f5;
+}
+
+.formContainer,
+.listContainer {
+  background: #fff;
+  border-radius: 20px;
+  padding: 24px;
+  box-shadow: 0 25px 50px rgba(15, 23, 42, 0.25);
+}
+
+.formContainer {
+  margin-bottom: 24px;
+}
+
+.formHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.formHeader h2 {
+  margin: 4px 0 0;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.fieldGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 5.6px;
+  font-weight: 500;
+  color: #0f172a;
+}
+
+.fieldGroup input,
+.fieldGroup select,
+.fieldGroup textarea {
+  border: 1px solid #cbd5f5;
+  border-radius: 12px;
+  padding: 10.4px 14.4px;
+  font-size: 16px;
+  font-family: inherit;
+  background: #f8fafc;
+}
+
+.fieldGroup textarea {
+  resize: vertical;
+}
+
+.fieldGroup input:focus,
+.fieldGroup select:focus,
+.fieldGroup textarea:focus {
+  outline: 2px solid #2563eb;
+  border-color: transparent;
+}
+
+.primaryButton {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 999px;
+  padding: 10.4px 24px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.primaryButton:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.primaryButton:not(:disabled):hover {
+  transform: translateY(-1px);
+  box-shadow: 0 10px 20px rgba(37, 99, 235, 0.25);
+}
+
+.ghostButton {
+  background: transparent;
+  border: 1px solid #cbd5f5;
+  border-radius: 999px;
+  padding: 8px 20px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.formError {
+  margin: 8px 0 0;
+  color: #dc2626;
+  font-weight: 600;
+}
+
+.listContainer {
+  color: #0f172a;
+}
+
+.listHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 24px;
+}
+
+.listHeader h2 {
+  margin: 0;
+}
+
+.listSubtitle {
+  margin: 2.4px 0 0;
+  color: #64748b;
+}
+
+.cardGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 24px;
+}
+
+.emptyMessage {
+  margin: 0;
+  padding: 32px;
+  border: 2px dashed #e2e8f0;
+  border-radius: 16px;
+  text-align: center;
+  color: #64748b;
+  background: #f8fafc;
+}
+
+.card {
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: 0 15px 35px rgba(15, 23, 42, 0.15);
+  background: #fff;
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+.cardMedia {
+  position: relative;
+  height: 180px;
+  overflow: hidden;
+}
+
+.cardMedia img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.cardBadges {
+  position: absolute;
+  top: 16px;
+  left: 16px;
+}
+
+.pricePill {
+  background: rgba(15, 23, 42, 0.85);
+  color: #f8fafc;
+  border-radius: 999px;
+  padding: 4.8px 14.4px;
+  font-size: 14.4px;
+  font-weight: 600;
+}
+
+.cardMenu {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+}
+
+.cardMenu > button {
+  background: rgba(15, 23, 42, 0.75);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  color: #fff;
+}
+
+.cardMenu > button svg {
+  fill: currentColor;
+}
+
+.cardMenuPopover {
+  position: absolute;
+  top: 120%;
+  right: 0;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 20px 40px rgba(15, 23, 42, 0.25);
+  display: flex;
+  flex-direction: column;
+  min-width: 140px;
+  overflow: hidden;
+}
+
+.cardMenuPopover button {
+  border: none;
+  background: transparent;
+  padding: 12px 16px;
+  text-align: left;
+  cursor: pointer;
+}
+
+.cardMenuPopover button:hover {
+  background: #f1f5f9;
+}
+
+.cardContent {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.cardTitleRow {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.cardTitleRow h3 {
+  margin: 0;
+}
+
+.cardMeta {
+  margin: 1.6px 0 0;
+  color: #64748b;
+}
+
+.cardDescription {
+  margin: 0;
+  color: #475569;
+}
+
+.ratingChip {
+  background: #f1f5f9;
+  border-radius: 999px;
+  padding: 4.8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 6.4px;
+  font-weight: 600;
+  color: #0f172a;
+}
+
+.ratingChip svg {
+  fill: #f59e0b;
+}
+
+.ratingEditor {
+  padding: 16px 20px 24px;
+  border-top: 1px solid #e2e8f0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.ratingEditor label {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-weight: 600;
+}
+
+.ratingEditor input[type="range"] {
+  accent-color: #2563eb;
+}
+
+.ratingEditorRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.ratingEditorRow strong {
+  font-size: 17.6px;
+}
+
+.ratingEditorRow > div {
+  display: flex;
+  gap: 12px;
+}
+
+@media (max-width: 768px) {
+  .outerContainer {
+    padding: 24px 16px 48px;
+  }
+
+  .formContainer,
+  .listContainer {
+    padding: 20px;
+  }
+}
